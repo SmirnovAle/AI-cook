@@ -1,0 +1,8 @@
+{
+  "name": "AI-Кулинар",
+  "description": "Ваш персональный шеф-повар, который придумывает рецепты по фотографии ваших продуктов.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
